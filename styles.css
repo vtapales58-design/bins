@@ -1,0 +1,473 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f9f9f9;
+}
+/* Header Styles with Aura Effect */
+header {
+  background-color: #333;
+  color: #fff;
+  padding: 1.5em 3em;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+  transition: all 0.5s ease-in-out;
+  margin-left: 250px; /* Prevents overlapping with side nav */
+}
+
+/* Aura Effect */
+header::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: -10px;
+  right: -10px;
+  bottom: -10px;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.3) 0%, rgba(0, 0, 0, 0) 80%);
+  z-index: -1;
+  border-radius: 10px;
+}
+
+/* Navigation */
+header nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: space-evenly; /* Even spacing between items */
+  align-items: center;
+  width: 100%;
+}
+
+/* Navigation Items */
+header nav ul li {
+  display: inline-block;
+  flex-grow: 1; /* Makes each item take equal space */
+  text-align: center;
+}
+
+/* Navigation Links */
+header nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bold;
+  transition: color 0.3s ease, transform 0.3s ease;
+  padding: 15px 20px;
+}
+
+/* Hover Effects */
+header nav a:hover {
+  color: #ffcc00;
+  transform: scale(1.1);
+  text-shadow: 0px 0px 10px rgba(255, 204, 0, 0.8);
+}
+
+/* Mobile Adjustments */
+@media only screen and (max-width: 768px) {
+  header {
+    margin-left: 0; /* Removes margin on small screens */
+    padding: 2em;
+  }
+
+  header nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+}
+
+.hero {
+  background-image: linear-gradient(to bottom, #333, #555);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  font-size: 48px;
+  flex-direction: column;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 64px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 24px;
+  margin-bottom: 40px;
+}
+
+/* Music Player Controls */
+.controls {
+  display: flex;
+  justify-content: space-between;
+  width: 400px;
+  align-items: center;
+}
+
+.play {
+  font-size: 72px; /* Make it bigger */
+  padding: 30px;
+  border: none;
+  border-radius: 50%;
+  background-color: #333;
+  color: #fff;
+  cursor: pointer;
+}
+
+.prev, .next {
+  font-size: 36px;
+  padding: 20px;
+  border-radius: 50%;
+  background-color: #333;
+  color: #fff;
+  cursor: pointer;
+}
+
+.prev:hover, .play:hover, .next:hover {
+  background-color: #555;
+}
+
+/* Spacing between buttons */
+.prev {
+  margin-right: 50px;
+}
+
+.next {
+  margin-left: 50px;
+}
+
+/* Side Navigation */
+/* Side Navigation */
+.side-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 250px;
+  height: 100vh;
+  background-color: #333;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  z-index: 1;
+}
+
+/* Profile Section */
+.side-nav .profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Center horizontally */
+  justify-content: center; /* Center vertically */
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.side-nav .profile img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #fff;
+}
+
+.side-nav .profile h3 {
+  font-size: 18px;
+  color: #fff;
+  margin-top: 10px;
+}
+
+/* Side Navigation List */
+.side-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.side-nav ul li {
+  margin-bottom: 20px;
+}
+
+.side-nav ul li a {
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.side-nav ul li a:hover {
+  color: #ccc;
+}
+
+/* Side Nav Icons */
+.side-nav ul li a i {
+  font-size: 36px;
+  transition: transform 0.3s ease;
+}
+
+.side-nav ul li a i:hover {
+  transform: scale(1.1);
+}
+
+/* Favorite Icon */
+.side-nav .favorite-icon {
+  font-size: 40px;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.side-nav .favorite-icon:hover {
+  transform: scale(1.2);
+  color: #ddd;
+}
+
+/* Explore Icon */
+.side-nav .explore-icon {
+  font-size: 40px;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.side-nav .explore-icon:hover {
+  transform: scale(1.2);
+  color: #ddd;
+}
+
+
+/* Content Area */
+.content {
+  margin-left: 250px;
+  width: calc(100% - 250px);
+}
+
+
+/* Video Library */
+.video-library {
+  margin-top: 40px;
+}
+
+.video-library h2 {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #333;
+}
+
+.video-library .grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+}
+
+.video-library .grid-item {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease-in-out;
+}
+.music-streaming .grid-item {
+  background-color: #fff; /* White background like video library */
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2); /* Soft shadow */
+  transition: transform 0.2s ease-in-out;
+  text-align: center;
+}
+
+/* Hover Effect */
+.music-streaming .grid-item:hover {
+  transform: scale(1.05);
+}
+
+.video-library .grid-item:hover {
+  transform: scale(1.05);
+}
+
+.video-library .grid-item img {
+  width: 100%;
+  height: auto;
+  max-height: 200px;
+  object-fit: cover;
+  border-radius: 10px 10px 0 0;
+}
+
+/* Music Streaming */
+.music-streaming {
+  margin-top: 40px;
+}
+
+.music-streaming h2 {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #333;
+}
+
+.music-streaming .grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+}
+
+/* Video Library & Music Streaming Titles */
+.video-library .grid-item h3, .music-library .grid-item h3 {
+  font-size: 24px;
+  font-weight: bold; /* Make title bold */
+  color: #333;
+  margin-top: 15px;
+  text-align: center;
+}
+
+/* Video Library & Music Streaming Descriptions */
+.video-library .grid-item p, .music-library .grid-item p {
+  font-size: 18px;
+  color: #666;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.music-streaming .grid-item img,
+.video-library .grid-item img {
+    width: 100%; /* Full width of the container */
+    max-width: 300px; /* Slightly larger but controlled */
+    height: auto; /* Maintain aspect ratio */
+    object-fit: contain; /* Ensures the whole image is visible */
+    border-radius: 15px; /* Smooth rounded corners */
+    display: block;
+    margin: 0 auto; /* Centers the image */
+}
+
+
+/* Popular Suggestions */
+.popular {
+  margin-top: 60px;
+  margin-left: 250px;
+}
+
+.popular h2 {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #333;
+}
+
+.popular .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* Slightly larger items */
+  gap: 20px;
+  justify-content: center; /* Centers the grid */
+}
+
+.popular .grid-item {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease-in-out;
+  text-align: center; /* Centers content */
+}
+
+.popular .grid-item:hover {
+  transform: scale(1.05);
+}
+
+.popular .grid-item img {
+  width: 90%; /* Similar size as Music Streaming & Video Library */
+  max-width: 250px;
+  height: 250px; /* Keep it square */
+  object-fit: cover; /* Ensures it looks like an album cover */
+  border-radius: 15px;
+  display: block;
+  margin: 0 auto; /* Centers the image */
+}
+
+.popular .grid-item h3 {
+  font-size: 24px;
+  font-weight: bold; /* Make title bold */
+  color: #333;
+  margin-top: 15px;
+  text-align: center;
+}
+
+.popular .grid-item p {
+  font-size: 18px;
+  color: #666;
+  margin-top: 10px;
+  text-align: center;
+}
+
+
+/* Responsive Design */
+@media only screen and (max-width: 768px) {
+  .side-nav {
+      width: 100%;
+      height: auto;
+      position: relative;
+      text-align: center;
+  }
+
+  .content {
+      margin-left: 0;
+      width: 100%;
+  }
+
+  .controls {
+      flex-wrap: wrap;
+      justify-content: center;
+  }
+
+  .prev, .next {
+      font-size: 28px;
+      padding: 15px;
+  }
+
+  .play {
+      font-size: 64px;
+      padding: 40px;
+  }
+
+  .video-library .grid,
+  .music-streaming .grid,
+  .popular .grid {
+      grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grid-item img {
+      max-height: 150px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .popular {
+    margin-left: 0; /* Remove the margin to fit mobile screens */
+    text-align: center;
+  }
+
+  .popular .grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 columns for balance */
+    gap: 15px; /* Reduce gap for better spacing */
+    justify-content: center;
+  }
+
+  .popular .grid-item {
+    width: 90%; /* Reduce width to prevent overflowing */
+    margin: 0 auto; /* Center items */
+  }
+
+  .popular .grid-item img {
+    max-width: 100%; /* Make images fully responsive */
+    height: auto; /* Maintain aspect ratio */
+  }
+}
